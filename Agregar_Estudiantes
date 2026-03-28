@@ -1,0 +1,21 @@
+# Crear la lista
+estudiantes = []
+
+# Agregar estudiantes desde teclado
+cantidad = int(input("¿Cuántos estudiantes desea ingresar?: "))
+
+for i in range(cantidad):
+    nombre = input("Ingrese el nombre del estudiante: ")
+    estudiantes.append(nombre)
+
+# Mostrar la lista
+print("\nLista de estudiantes:")
+for estudiante in estudiantes:
+    print(estudiante)
+
+# Buscar un estudiante
+buscar = input("\nIngrese el nombre a buscar: ")
+if buscar in estudiantes:
+    print("El estudiante", buscar, "sí está en la lista")
+else:
+    print("El estudiante no está en la lista")
